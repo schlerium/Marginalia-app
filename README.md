@@ -4,6 +4,11 @@
 
 Marginalia reads your PDFs, Word documents and text files, and lets you write notes right beside them. It takes the best ideas from the reading and note-taking apps you already know, and leaves out the parts you don't need: no ads, no trackers, no accounts, no subscriptions.
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/schlerium/Marginalia-app/main/marginalia_icon.png" width="120" alt="Marginalia">
+</p>
+
+---
 ---
 
 ## Why Marginalia
