@@ -11,7 +11,9 @@ Marginalia reads your PDFs, Word documents and text files, and lets you write no
 - 🚫 **No ads, no tracking, no account.** Your files never leave your phone.
 - ⚡ **Light and fast.** A single app, works offline.
 - 🎨 **Looks at home.** Dark and light themes, clean typography, and a notes editor modelled on the apps you already use.
-- 🧭 **Does one job well.** Read, annotate, take notes. Nothing else.
+- 🧭 **Does one job well.** Read, doodle, take notes. Nothing else.
+
+### Its not perfect but it wouldn't let you down during your worst days.
 
 ---
 
@@ -20,7 +22,7 @@ Marginalia reads your PDFs, Word documents and text files, and lets you write no
 ### Reader
 | | |
 |---|---|
-| **Formats** | PDF, `.docx`, `.txt`, `.md` |
+| **Formats** | `.pdf`, `.docx`, `.txt`, `.md` |
 | **Zoom & scroll** | Pinch to zoom, smooth scrolling, page-number jump |
 | **Progress** | Shows how far you are in a document and remembers your place |
 | **Page sorter** | Reorder, copy, cut or delete PDF pages with a visual grid |
@@ -53,17 +55,6 @@ Marginalia reads your PDFs, Word documents and text files, and lets you write no
 2. Install it and allow installs from this source if asked.
 3. Tap **Open** and choose a file.
 4. Optional: set Marginalia as your default PDF reader from the first-launch prompt.
-
-### Build it yourself
-This repo builds with GitHub Actions (see `.github/workflows/build.yml`):
-
-```bash
-cd marginalia-android
-gradle assembleDebug      # debug build
-gradle assembleRelease   # signed release, if keystore secrets are set
-```
-
-The APK appears in `app/build/outputs/apk/`.
 
 ---
 
@@ -100,10 +91,10 @@ Suggestions are welcome. Open an issue with the feature and why it would help yo
 
 Inspired by the reading and note-taking apps that set the bar for clean, focused design. Marginalia is an independent project and is not affiliated with any of them.
 
-## Licence
+## License
 
-Add your licence here (for example MIT, or "All rights reserved" if you prefer).
+This project is licensed under the [MIT License](LICENSE)
 
 ---
 
-*Read more. Write in the margins. Keep your attention.*
+Copyright © 2026 Schlerium
